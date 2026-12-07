@@ -6,17 +6,21 @@ class Solution {
             set.add(num);
         }
         int max = 0;  
-        for(int num : set) {       
-            if(!set.contains(num - 1)) {
-                int count = 1;
-                int current = num; 
-                while(set.contains(current + 1)) {
-                    current++;
-                    count++;
-                }
-                max = Math.max(max, count);
+       for(int num : set){
+        if(!set.contains(num-1)){
+            int count = 1;
+            int current = num;
+
+            while(set.contains(current
+            
+            +1)){
+              count++;
+              current++;
             }
+                max = Math.max(count,max);
+
         }
+       }
         return max;
     }
 }
